@@ -1,0 +1,22 @@
+﻿@model HEMS.Models.Choice
+
+<h2>Edit Choice</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="ChoiceId" />
+    <input type="hidden" asp-for="QuestionId" />
+
+    <div class="form-group">
+        <label>Choice Text</label>
+        <input asp-for="ChoiceText" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>
+            <input asp-for="IsAnswer" type="checkbox" />
+            Correct Answer
+        </label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>

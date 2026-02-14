@@ -1,0 +1,15 @@
+﻿@model HEMS.Models.User
+
+<h3>Confirm Delete</h3>
+
+<div class="alert alert-danger">
+    Are you sure you want to delete user <strong>@Model.Username</strong>?
+</div>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" value="@Model.UserId" />
+
+    <button class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

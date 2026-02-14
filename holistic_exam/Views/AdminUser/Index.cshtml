@@ -1,0 +1,62 @@
+﻿@model List<HEMS.Models.User>
+@if (TempData["ResetPasswordInfo"] != null)
+{
+    <div class="alert alert-info">
+        <strong>Password Reset Successful</strong><br />
+        @TempData["ResetPasswordInfo"]
+    </div>
+}
+
+<h3 class="mb-3">User Management</h3>
+
+<a asp-action="Create" class="btn btn-primary mb-3">
+    ➕ Add User
+</a>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Username</th>
+            <th>Role</th>
+            <th>Actions</th>
+            <th>Reset Password</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var user in Model)
+            {
+                <tr>
+                    <td>@user.Username</td>
+                    <td>@(user.Role?.RoleName ?? "N/A")</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@user.UserId"
+                           class="btn btn-sm btn-warning">Edit</a>
+
+                        <a asp-action="Delete" asp-route-id="@user.UserId"
+                           class="btn btn-sm btn-danger"
+                           onclick="return confirm('Are you sure?')">
+                            Delete
+                        </a>
+                    </td>
+                    <td>
+                        <a asp-action="ResetPassword"
+                           asp-route-id="@user.UserId"
+                           class="btn btn-sm btn-warning">
+                            🔁 Reset Password
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="3" class="text-center text-muted">
+                    No users found
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

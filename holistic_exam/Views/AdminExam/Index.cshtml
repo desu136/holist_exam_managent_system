@@ -1,0 +1,121 @@
+﻿@using HEMS.Models
+@model List<Exam>
+
+@{
+    ViewData["Title"] = "Manage Exams";
+}
+
+<div class="d-flex justify-content-between mb-3">
+    <h4>Exams</h4>
+    <a class="btn btn-primary" asp-action="Create">
+        + Create Exam
+    </a>
+</div>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-warning">
+        @TempData["Error"]
+    </div>
+}
+
+<table class="table table-bordered shadow-sm">
+    <thead class="table-light">
+        <tr>
+            <th>Title</th>
+            <th>Duration (min)</th>
+            <th>Status</th>
+            <th>Access</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var exam in Model)
+        {
+            var access = exam.ExamAccesses?.FirstOrDefault();
+
+            <tr>
+                <td>@exam.ExamTitle</td>
+                <td>@exam.DurationMinutes</td>
+                <td>
+                    <span class="badge
+                            @(exam.ExamStatus == "Published" ? "bg-success" : "bg-secondary")">
+                        @exam.ExamStatus
+                    </span>
+                </td>
+                <td>
+                    @if (access != null)
+                    {
+                        if (access.IsActive)
+                        {
+                            <span class="badge bg-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger">Inactive</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">No Access</span>
+                    }
+                </td>
+                <td>
+                    @* Publish *@
+                    @if (exam.ExamStatus != "Published")
+                    {
+                        <a class="btn btn-sm btn-success"
+                           asp-action="Publish"
+                           asp-route-id="@exam.ExamId">
+                            Publish
+                        </a>
+                    }
+
+                    @* Edit *@
+                    <a class="btn btn-sm btn-warning"
+                       asp-action="Edit"
+                       asp-route-id="@exam.ExamId">
+                        Edit
+                    </a>
+
+                    @* Set Password *@
+                    <a class="btn btn-sm btn-info text-white"
+                       asp-action="SetPassword"
+                       asp-route-id="@exam.ExamId">
+                        Set Password
+                    </a>
+
+                    @* Activate / Deactivate *@
+                    @if (exam.ExamStatus == "Published" && access != null)
+                    {
+                        if (access.IsActive)
+                        {
+                            <a class="btn btn-sm btn-danger"
+                               asp-action="Deactivate"
+                               asp-route-id="@exam.ExamId">
+                                Deactivate
+                            </a>
+                        }
+                        else
+                        {
+                            <a class="btn btn-sm btn-success"
+                               asp-action="Activate"
+                               asp-route-id="@exam.ExamId">
+                                Activate
+                            </a>
+                        }
+                    }
+
+                    <a asp-controller="AdminExam"
+                       asp-action="ExamDetails"
+                       asp-route-examId="@exam.ExamId"
+                       class="btn btn-sm btn-primary">
+                        View
+                    </a>
+                  
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,32 @@
+﻿@using HEMS.Models
+@model List<Exam>
+
+<h3>Select Exam to Manage Questions</h3>
+
+<table class="table table-hover">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Duration</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var exam in Model)
+        {
+            <tr>
+                <td>@exam.ExamTitle</td>
+                <td>@exam.DurationMinutes min</td>
+                <td>
+
+                    <a asp-controller="AdminQuestion"
+                       asp-action="Index"
+                       asp-route-examId="@exam.ExamId"
+                       class="btn btn-sm btn-primary">
+                        Manage Questions
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

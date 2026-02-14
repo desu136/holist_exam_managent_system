@@ -1,0 +1,32 @@
+﻿@model HEMS.Models.Choice
+
+@{
+    ViewData["Title"] = "Add Choice";
+}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h5>Add Choice</h5>
+
+        <form asp-action="Create" method="post">
+            <input type="hidden" asp-for="QuestionId" />
+
+            <div class="mb-3">
+                <label asp-for="ChoiceText" class="form-label"></label>
+                <input asp-for="ChoiceText" class="form-control" />
+                <span asp-validation-for="ChoiceText" class="text-danger"></span>
+            </div>
+
+            <div class="form-check mb-3">
+                <input asp-for="IsAnswer" class="form-check-input" />
+                <label asp-for="IsAnswer" class="form-check-label">
+                    Correct Answer
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Save Choice
+            </button>
+        </form>
+    </div>
+</div>

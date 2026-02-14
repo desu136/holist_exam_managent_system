@@ -1,0 +1,19 @@
+﻿@model HEMS.Models.Choice
+
+<h2>Delete Choice</h2>
+
+<div class="alert alert-danger">
+    Are you sure you want to delete this choice?
+</div>
+
+<p>
+    <strong>@Model.ChoiceText</strong>
+</p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="ChoiceId" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" asp-route-questionId="@Model.QuestionId" class="btn btn-secondary">
+        Cancel
+    </a>
+</form>

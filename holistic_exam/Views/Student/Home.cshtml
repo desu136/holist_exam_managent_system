@@ -1,0 +1,69 @@
+﻿@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h3 class="fw-bold">🎓 Welcome, Student</h3>
+                <p class="text-muted">
+                    From here you can access your exams, view results, and manage your profile.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center">
+            <div class="card-body">
+                <h5 class="card-title">📝 My Exams</h5>
+                <p class="card-text text-muted">
+                    View and take available exams.
+                </p>
+                <a asp-controller="Student" asp-action="MyExam"
+                   class="btn btn-primary">
+                    Go
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center">
+            <div class="card-body">
+                <h5 class="card-title">📊 My Results</h5>
+                <p class="card-text text-muted">
+                    Review your submitted exam results.
+                </p>
+                <a asp-controller="Student"
+                   asp-action="ExamResults"
+                   class="btn btn-success">
+                    View
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center">
+            <div class="card-body">
+                <h5 class="card-title">⚙️ Account Settings</h5>
+                <p class="card-text text-muted">
+                    Change username or password.
+                </p>
+               
+                <a class="btn btn-secondary"
+                   asp-controller="Student"
+                   asp-action="ChangeCredentials">
+                    Change Password
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>

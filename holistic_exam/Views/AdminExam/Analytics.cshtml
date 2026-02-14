@@ -1,0 +1,59 @@
+﻿
+@model HEMS.ViewModels.AdminExamAnalyticsViewModel
+
+<h3 class="mb-4">📊 Exam Analytics – @Model.ExamTitle</h3>
+
+@if (Model.TotalStudents == 0)
+{
+    <div class="alert alert-info">
+        No submissions yet.
+    </div>
+}
+else
+{
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <strong>Total Students</strong>
+                <h4>@Model.TotalStudents</h4>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <strong>Average Score</strong>
+                <h4>@Model.AverageScore %</h4>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <strong>Pass Rate</strong>
+                <h4>@Model.PassRate %</h4>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <strong>Highest / Lowest</strong>
+                <h5>@Model.HighestScore % / @Model.LowestScore %</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h5>Pass vs Fail</h5>
+            <ul>
+                <li>Passed: @Model.PassCount</li>
+                <li>Failed: @Model.FailCount</li>
+            </ul>
+
+            <a asp-action="DownloadAnalyticsPdf"
+               asp-route-examId="@Model.ExamId"
+               class="btn btn-outline-danger mt-3">
+                📄 Download PDF Report
+            </a>
+        </div>
+    </div>
+}

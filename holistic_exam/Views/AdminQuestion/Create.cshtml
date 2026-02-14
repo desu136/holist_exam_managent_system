@@ -1,0 +1,33 @@
+﻿@model HEMS.Models.Question
+
+@{
+    ViewData["Title"] = "Create Question";
+}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h5 class="mb-3">Add Question</h5>
+
+        <form asp-action="Create" method="post">
+
+            <input type="hidden" asp-for="ExamId" />
+
+            <div class="mb-3">
+                <label asp-for="QuestionText" class="form-label"></label>
+                <textarea asp-for="QuestionText" class="form-control"></textarea>
+                <span asp-validation-for="QuestionText" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="MarkWeight" class="form-label"></label>
+                <input asp-for="MarkWeight" class="form-control" />
+                <span asp-validation-for="MarkWeight" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Save Question
+            </button>
+        </form>
+
+    </div>
+</div>

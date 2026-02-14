@@ -1,0 +1,25 @@
+﻿@model HEMS.Models.Exam
+
+<h3>@Model.ExamTitle</h3>
+
+<p><strong>Duration:</strong> @Model.DurationMinutes minutes</p>
+<p><strong>Total Questions:</strong> @Model.Questions.Count</p>
+
+<hr />
+
+<h5>Questions</h5>
+@foreach (var q in Model.Questions)
+{
+    <div class="mb-3">
+        <strong>@q.QuestionText</strong>
+        <ul>
+            @foreach (var c in q.Choices)
+            {
+                <li>
+                    @c.ChoiceText
+                    @(c.IsAnswer ? "✔" : "")
+                </li>
+            }
+        </ul>
+    </div>
+}

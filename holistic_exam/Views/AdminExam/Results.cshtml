@@ -1,0 +1,58 @@
+﻿@model AdminExamResultsViewModel
+
+
+<h3 class="mb-4">@ViewData["Title"]</h3>
+
+<form asp-action="RegenerateResults" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="examId" value="@Model.ExamId" />
+
+    <button class="btn btn-warning"
+            onclick="return confirm('Recalculate all results?')">
+        🔄 Regenerate Results
+    </button>
+</form>
+<table class="table table-bordered table-striped">
+   
+    <thead class="table-light">
+        <tr>
+            <th>Student</th>
+            <th>Score</th>
+            <th>Percentage</th>
+            <th>Status</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+      @foreach (var r in Model.Results)
+{
+       <tr>
+        <td>@r.StudentName</td>
+                <td>@Math.Round(@r.Score, 2)</td>
+        <td>@Math.Round(r.Percentage, 2)%</td>
+       
+
+
+
+                <td>
+                    @if (r.IsPassed)
+                    {
+                        <span class="badge bg-success">Pass</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Fail</span>
+                    }
+                </td>
+
+                <td>
+                    <a asp-action="ResultDetails"
+                       asp-route-resultId="@r.ExamResultId"
+                       class="btn btn-sm btn-primary">
+                        View
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

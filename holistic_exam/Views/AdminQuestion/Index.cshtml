@@ -1,0 +1,51 @@
+﻿@model List<HEMS.Models.Question>
+
+@{
+    ViewData["Title"] = "Questions";
+}
+
+<div class="d-flex justify-content-between mb-3">
+    <h5>Questions</h5>
+    <a asp-action="Create"
+       asp-route-examId="@ViewBag.ExamId"
+       class="btn btn-primary">
+        + Add Question
+    </a>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Question</th>
+            <th>Mark</th>
+            <th>Actions</th> 
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var q in Model)
+        {
+            <tr>
+                <td>@q.QuestionId</td>
+                <td>@q.QuestionText</td>
+                <td>@q.MarkWeight</td>
+                <td>
+                    <a asp-controller="AdminChoice"
+                       asp-action="Index"
+                       asp-route-questionId="@q.QuestionId"
+                       class="btn btn-sm btn-outline-primary">
+                        Manage Choices
+                    </a>
+
+                    <a asp-action="Edit" asp-route-id="@q.QuestionId" class="btn btn-sm btn-warning">
+                        Edit
+                    </a>
+
+                    <a asp-action="Delete" asp-route-id="@q.QuestionId" class="btn btn-sm btn-danger">
+                        Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,55 @@
+﻿@model List<HEMS.Models.Choice> 
+<a asp-controller="AdminQuestion"
+   asp-action="Index"
+   asp-route-examId="@ViewBag.ExamId"
+   class="btn btn-outline-secondary mb-3">
+    ← Back to Question List
+</a>
+
+
+@{
+    ViewData["Title"] = "Choices";
+}
+
+<div class="d-flex justify-content-between mb-3">
+    <h5>Choices</h5>
+    
+    <a asp-action="Create"
+       asp-route-questionId="@ViewBag.QuestionId"
+       class="btn btn-primary">
+        + Add Choice
+    </a>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Choice</th>
+            <th>Correct?</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.ChoiceText</td>
+                <td>
+                    @if (c.IsAnswer)
+                    {
+                        <span class="badge bg-success">Correct</span>
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@c.ChoiceId" class="btn btn-sm btn-warning">
+                        Edit
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@c.ChoiceId" class="btn btn-sm btn-danger">
+                        Delete
+                    </a>
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

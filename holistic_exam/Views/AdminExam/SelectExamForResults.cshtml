@@ -1,0 +1,30 @@
+﻿@using HEMS.Models
+@model List<Exam>
+
+<h3>Select Exam to View Results</h3>
+
+<table class="table table-hover">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var exam in Model)
+        {
+            <tr>
+                <td>@exam.ExamTitle</td>
+                <td>@exam.ExamStatus</td>
+                <td>
+                    <a asp-action="Results"
+                       asp-route-examId="@exam.ExamId"
+                       class="btn btn-sm btn-info">
+                        View Results
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

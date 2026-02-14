@@ -1,0 +1,36 @@
+﻿@model List<HEMS.Models.Exam>
+
+<h3>My Exams</h3>
+
+@if (!Model.Any())
+{
+    <p>No exams assigned.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Exam</th>
+                <th>Duration</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var exam in Model)
+            {
+                <tr>
+                    <td>@exam.ExamTitle</td>
+                    <td>@exam.DurationMinutes minutes</td>
+                    <td>
+                        <a asp-action="EnterExamPassword"
+                           asp-route-examId="@exam.ExamId"
+                           class="btn btn-sm btn-primary">
+                            Start Exam
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

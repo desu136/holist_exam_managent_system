@@ -1,0 +1,65 @@
+﻿
+@model AdminResultDetailsViewModel
+<a asp-action="Results"
+   asp-route-examId="@Model.ExamId"
+   class="btn btn-secondary mt-3">
+    Back to Results
+</a>
+
+<h3 class="mb-4">
+    @Model.ExamTitle – Result Details
+</h3>
+
+<p>
+    <strong>Student:</strong> @Model.StudentName
+</p>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>#</th>
+            <th>Question</th>
+            <th>Student Answer</th>
+            <th>Correct Answer</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var q in Model.Questions)
+        {
+            <tr>
+                <td>@q.QuestionNumber</td>
+
+                <td>@q.QuestionText</td>
+
+                <td>
+                    @if (q.StudentAnswer == "Not Answered")
+                    {
+                        <span class="text-muted">Not Answered</span>
+                    }
+                    else
+                    {
+                        @q.StudentAnswer
+                    }
+                </td>
+
+                <td>
+                    <strong>@q.CorrectAnswer</strong>
+                </td>
+
+                <td>
+                    @if (q.IsCorrect)
+                    {
+                        <span class="badge bg-success">Correct</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Wrong</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+

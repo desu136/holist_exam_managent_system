@@ -1,0 +1,45 @@
+﻿@using HEMS.Models
+@model List<Exam>
+
+@{
+    ViewData["Title"] = "My Exam";
+}
+
+<h4 class="mb-4">Available Exams</h4>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        No exams are available at the moment.
+    </div>
+}
+else
+{
+    <div class="row">
+        @foreach (var exam in Model)
+        {
+            <div class="col-md-4 mb-3">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">@exam.ExamTitle</h5>
+                        <p class="text-muted">
+                            @exam.Description
+                        </p>
+                        <p>
+                            ⏱ ⏱ Duration: <strong>@exam.DurationMinutes min</strong>
+
+                        </p>
+
+                        <a class="btn btn-primary w-100"
+                           asp-controller="Student"
+                           asp-action="EnterExamPassword"
+                           asp-route-examId="@exam.ExamId">
+                            Start Exam
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

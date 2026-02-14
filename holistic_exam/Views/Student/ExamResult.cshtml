@@ -1,0 +1,31 @@
+﻿@model HEMS.Models.ExamResult
+
+@{
+    ViewData["Title"] = "Exam Result";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-sm">
+        <div class="card-body text-center">
+
+            <h4 class="mb-3">Exam Result</h4>
+
+            <p><strong>Total Questions:</strong> @Model.TotalQuestions</p>
+            <p><strong>Correct Answers:</strong> @Model.CorrectAnswers</p>
+            <p><strong>Score:</strong>@Math.Round( @Model.Score,2)</p>
+            <p><strong>Percentage:</strong> @Math.Round(@Model.Percentage,2 )%</p>
+
+            <h5 class="mt-3">
+                Grade:
+                <span class="badge bg-success">@Model.Grade</span>
+            </h5>
+
+            <a asp-action="DownloadResultPdf"
+               asp-route-examId="@Model.ExamId"
+               class="btn btn-outline-danger mt-3">
+                📄 Download PDF Result
+            </a>
+
+        </div>
+    </div>
+</div>

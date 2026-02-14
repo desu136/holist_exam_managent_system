@@ -1,0 +1,11 @@
+﻿@model BulkStudentUploadViewModel
+
+<h4>Bulk Student Registration</h4>
+
+<form asp-action="BulkUploadStudents" method="post" enctype="multipart/form-data">
+    @Html.AntiForgeryToken()
+
+    <input type="file" asp-for="File" class="form-control" required />
+
+    <button class="btn btn-success mt-3">Upload Students</button>
+</form>

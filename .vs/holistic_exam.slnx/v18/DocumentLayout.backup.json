@@ -1,0 +1,1453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\examdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\examdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\admin\\bulkuploadquestions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\admin\\bulkuploadquestions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\admin\\bulkuploadstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\admin\\bulkuploadstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\bulkstudentuploadviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\bulkstudentuploadviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\bulkquestionuploadviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\bulkquestionuploadviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\takeexam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\takeexam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\adminquestioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\adminquestioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\data\\hemsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\data\\hemsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminquestion\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminquestion\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\adminexamanalyticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\adminexamanalyticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\adminexamresultrowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\adminexamresultrowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\adminexamresultsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\adminexamresultsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\adminexamsessionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\adminexamsessionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\adminresultdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\adminresultdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\changecredentialsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\changecredentialsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\createstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\createstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\createuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\createuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\edituserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\edituserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\exampasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\exampasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\questionnavviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\questionnavviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\studentexamresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\studentexamresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\viewmodels\\takeexamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\viewmodels\\takeexamviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\services\\usercredentialgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\services\\usercredentialgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminchoice\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminchoice\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\studentexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\studentexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\filters\\authorizesessionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\filters\\authorizesessionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\adminusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\adminusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\services\\pdfreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\services\\pdfreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\adminexamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\adminexamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\activesessions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\activesessions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\examsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\examsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\sessionconflict.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\sessionconflict.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\migrations\\20260201173009_addexamsessions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\migrations\\20260201173009_addexamsessions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminuser\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminuser\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\migrations\\20260201111633_adduserflags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\migrations\\20260201111633_adduserflags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\results.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\results.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminchoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminchoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\adminchoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\adminchoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\selectexamforquestions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\selectexamforquestions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\examresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\examresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\examresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\examresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\myexams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\myexams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\myexam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\myexam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\reports\\studentresultreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\reports\\studentresultreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\reports\\adminexamsummaryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\reports\\adminexamsummaryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\analytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\analytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\hems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\hems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\selectexamforanalytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\selectexamforanalytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\selectexamforresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\selectexamforresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\migrations\\20260131183240_addupdatedattoexamresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\migrations\\20260131183240_addupdatedattoexamresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\examresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\examresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\changecredentials.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\changecredentials.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\resultdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\resultdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\models\\examattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\models\\examattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminchoice\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminchoice\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminquestion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminquestion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminquestion\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminquestion\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminchoice\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminchoice\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminquestion\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminquestion\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminuser\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminuser\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminuser\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminuser\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\migrations\\20260130073817_addexamresultprimarykey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\migrations\\20260130073817_addexamresultprimarykey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\migrations\\20260130033006_makechoiceidnullableinexamattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\migrations\\20260130033006_makechoiceidnullableinexamattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\enterexampassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\enterexampassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\setpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\setpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\adminexam\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\adminexam\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|c:\\users\\hp\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\views\\student\\exampassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C853359-EC4E-BFC8-84BE-A85925F36983}|holistic_exam\\HEMS.csproj|solutionrelative:holistic_exam\\views\\student\\exampassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 85,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExamDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\ExamDetails.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\ExamDetails.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\ExamDetails.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\ExamDetails.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T13:37:05.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BulkStudentUploadViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\BulkStudentUploadViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\BulkStudentUploadViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\BulkStudentUploadViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\BulkStudentUploadViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:37:33.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BulkUploadQuestions.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Admin\\BulkUploadQuestions.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Admin\\BulkUploadQuestions.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Admin\\BulkUploadQuestions.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Admin\\BulkUploadQuestions.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T12:04:34.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BulkUploadStudents.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Admin\\BulkUploadStudents.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Admin\\BulkUploadStudents.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Admin\\BulkUploadStudents.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Admin\\BulkUploadStudents.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T12:03:17.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BulkQuestionUploadViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\BulkQuestionUploadViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\BulkQuestionUploadViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\BulkQuestionUploadViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\BulkQuestionUploadViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:00:21.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminExamResultRowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamResultRowViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\AdminExamResultRowViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamResultRowViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\AdminExamResultRowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T13:46:39.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T15:57:20.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkCAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T16:21:58.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TakeExam.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\TakeExam.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\TakeExam.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\TakeExam.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\TakeExam.cshtml",
+              "ViewState": "AgIAAOIBAAAAAAAAAAAmwLwBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T07:52:15.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "QuestionNavViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\QuestionNavViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\QuestionNavViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\QuestionNavViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\QuestionNavViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T01:38:34.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Create.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminQuestion\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Create.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminQuestion\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T12:31:02.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "StudentExam.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\StudentExam.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\StudentExam.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\StudentExam.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\StudentExam.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:57:31.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\Question.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Question.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\Question.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:53:21.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Create.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminChoice\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Create.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminChoice\\Create.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T18:45:51.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminExamAnalyticsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamAnalyticsViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\AdminExamAnalyticsViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamAnalyticsViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\AdminExamAnalyticsViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T08:08:43.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\User.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\User.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\User.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T19:06:45.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Role.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:13:26.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Student.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\Student.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:19:37.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Exam.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\Exam.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Exam.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:52:00.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuthorizeSessionAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Filters\\AuthorizeSessionAttribute.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Filters\\AuthorizeSessionAttribute.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Filters\\AuthorizeSessionAttribute.cs",
+              "RelativeToolTip": "holistic_exam\\Filters\\AuthorizeSessionAttribute.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T16:12:11.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Choice.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Choice.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\Choice.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\Choice.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\Choice.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wBAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:54:10.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AdminUserController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminUserController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\AdminUserController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminUserController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\AdminUserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:40:33.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PdfReportService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Services\\PdfReportService.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Services\\PdfReportService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Services\\PdfReportService.cs",
+              "RelativeToolTip": "holistic_exam\\Services\\PdfReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:05:52.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Program.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Program.cs",
+              "RelativeToolTip": "holistic_exam\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:45:40.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAmwFcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T18:01:00.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260201111633_AddUserFlags.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260201111633_AddUserFlags.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Migrations\\20260201111633_AddUserFlags.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260201111633_AddUserFlags.cs",
+              "RelativeToolTip": "holistic_exam\\Migrations\\20260201111633_AddUserFlags.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:16:34.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "holistic_exam\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T18:21:50.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ExamSession.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\ExamSession.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\ExamSession.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\ExamSession.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\ExamSession.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA3wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:26:47.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260201173009_AddExamSessions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260201173009_AddExamSessions.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Migrations\\20260201173009_AddExamSessions.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260201173009_AddExamSessions.cs",
+              "RelativeToolTip": "holistic_exam\\Migrations\\20260201173009_AddExamSessions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:30:10.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SessionConflict.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\SessionConflict.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\SessionConflict.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\SessionConflict.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\SessionConflict.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T18:03:35.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminExamSessionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamSessionViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\AdminExamSessionViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamSessionViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\AdminExamSessionViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:55:23.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "holistic_exam\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "holistic_exam\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-02T00:20:14.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T00:28:38.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\appsettings.json",
+              "RelativeDocumentMoniker": "holistic_exam\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\appsettings.json",
+              "RelativeToolTip": "holistic_exam\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-01T23:46:36.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateStudentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\CreateStudentViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\CreateStudentViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\CreateStudentViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\CreateStudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:10:37.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ActiveSessions.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\ActiveSessions.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\ActiveSessions.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\ActiveSessions.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\ActiveSessions.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T18:57:59.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HEMSDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Data\\HEMSDbContext.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Data\\HEMSDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Data\\HEMSDbContext.cs",
+              "RelativeToolTip": "holistic_exam\\Data\\HEMSDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T10:26:47.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserCredentialGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Services\\UserCredentialGenerator.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Services\\UserCredentialGenerator.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Services\\UserCredentialGenerator.cs",
+              "RelativeToolTip": "holistic_exam\\Services\\UserCredentialGenerator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA7wBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T10:10:55.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StudentExamResultViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\StudentExamResultViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\StudentExamResultViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\StudentExamResultViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\StudentExamResultViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:39:09.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "StudentResultReport.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Reports\\StudentResultReport.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Reports\\StudentResultReport.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Reports\\StudentResultReport.cs",
+              "RelativeToolTip": "holistic_exam\\Reports\\StudentResultReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:04:46.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AdminExamSummaryReport.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Reports\\AdminExamSummaryReport.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Reports\\AdminExamSummaryReport.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Reports\\AdminExamSummaryReport.cs",
+              "RelativeToolTip": "holistic_exam\\Reports\\AdminExamSummaryReport.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:04:17.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SelectExamForAnalytics.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SelectExamForAnalytics.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\SelectExamForAnalytics.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SelectExamForAnalytics.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\SelectExamForAnalytics.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T03:45:41.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "SelectExamForResults.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SelectExamForResults.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\SelectExamForResults.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SelectExamForResults.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\SelectExamForResults.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T03:17:41.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "SelectExamForQuestions.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SelectExamForQuestions.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\SelectExamForQuestions.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SelectExamForQuestions.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\SelectExamForQuestions.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T03:15:35.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ExamResults.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ExamResults.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\ExamResults.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ExamResults.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\ExamResults.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T20:49:21.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20260131183240_AddUpdatedAtToExamResult.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260131183240_AddUpdatedAtToExamResult.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Migrations\\20260131183240_AddUpdatedAtToExamResult.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260131183240_AddUpdatedAtToExamResult.cs",
+              "RelativeToolTip": "holistic_exam\\Migrations\\20260131183240_AddUpdatedAtToExamResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T18:32:41.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminExamResultsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamResultsViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\AdminExamResultsViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminExamResultsViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\AdminExamResultsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T17:42:32.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ChangeCredentials.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ChangeCredentials.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\ChangeCredentials.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ChangeCredentials.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\ChangeCredentials.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAIBJwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T16:14:48.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChangeCredentialsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\ChangeCredentialsViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\ChangeCredentialsViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\ChangeCredentialsViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\ChangeCredentialsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T16:12:02.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminResultDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminResultDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\AdminResultDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\AdminResultDetailsViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\AdminResultDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T13:56:56.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ResultDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\ResultDetails.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\ResultDetails.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\ResultDetails.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\ResultDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T13:08:28.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Results.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Results.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\Results.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Results.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\Results.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T13:05:30.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Analytics.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Analytics.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\Analytics.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Analytics.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\Analytics.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAIBJwDcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T08:13:31.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Edit.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Edit.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwCgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T06:33:16.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Delete.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminChoice\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Delete.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminChoice\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T06:05:39.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Delete.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminQuestion\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Delete.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminQuestion\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T06:02:21.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Edit.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminChoice\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Edit.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminChoice\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T04:25:16.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Edit.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminQuestion\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Edit.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminQuestion\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T04:20:36.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Delete.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminUser\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Delete.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminUser\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T03:05:55.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Edit.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminUser\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Edit.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminUser\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T03:03:36.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\EditUserViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\EditUserViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\EditUserViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\EditUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T02:55:20.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Create.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminUser\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Create.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminUser\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T19:01:42.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\CreateUserViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\CreateUserViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\CreateUserViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\CreateUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:58:38.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Index.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminUser\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminUser\\Index.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminUser\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T18:43:47.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "MyExams.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\MyExams.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\MyExams.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\MyExams.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\MyExams.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T07:59:33.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "20260130073817_AddExamResultPrimaryKey.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260130073817_AddExamResultPrimaryKey.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Migrations\\20260130073817_AddExamResultPrimaryKey.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260130073817_AddExamResultPrimaryKey.cs",
+              "RelativeToolTip": "holistic_exam\\Migrations\\20260130073817_AddExamResultPrimaryKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T07:38:18.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ExamResult.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ExamResult.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\ExamResult.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ExamResult.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\ExamResult.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T07:21:08.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "20260130033006_MakeChoiceIdNullableInExamAttempt.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260130033006_MakeChoiceIdNullableInExamAttempt.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Migrations\\20260130033006_MakeChoiceIdNullableInExamAttempt.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Migrations\\20260130033006_MakeChoiceIdNullableInExamAttempt.cs",
+              "RelativeToolTip": "holistic_exam\\Migrations\\20260130033006_MakeChoiceIdNullableInExamAttempt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T03:30:07.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Index.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminChoice\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminChoice\\Index.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminChoice\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T18:44:40.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AdminChoiceController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminChoiceController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\AdminChoiceController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminChoiceController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\AdminChoiceController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIBQwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:40:58.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Index.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminQuestion\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminQuestion\\Index.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminQuestion\\Index.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAIBJwC0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T12:29:49.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminQuestionController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminQuestionController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\AdminQuestionController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminQuestionController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\AdminQuestionController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAiwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:27:48.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TakeExamViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\TakeExamViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\TakeExamViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\TakeExamViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\TakeExamViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:13:49.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "EnterExamPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\EnterExamPassword.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\EnterExamPassword.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\EnterExamPassword.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\EnterExamPassword.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T08:04:43.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "SetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SetPassword.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\SetPassword.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\SetPassword.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\SetPassword.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T07:30:04.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Create.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Create.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T19:41:21.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Index.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\AdminExam\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\AdminExam\\Index.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\AdminExam\\Index.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T19:39:00.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminExamController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminExamController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\AdminExamController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminExamController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\AdminExamController.cs",
+              "ViewState": "AgIAAN4BAAAAAAAAAAAqwBYCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T19:37:14.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ExamPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ExamPassword.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\ExamPassword.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\ExamPassword.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\ExamPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T19:12:30.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ExamPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\ExamPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\ExamPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\ExamPasswordViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\ExamPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T19:06:55.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "MyExam.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\MyExam.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\MyExam.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\MyExam.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\MyExam.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T18:13:52.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\Home.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Student\\Home.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Student\\Home.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Student\\Home.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T16:25:26.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "holistic_exam\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "holistic_exam\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAIwGYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T16:19:51.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowGwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T16:13:45.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "holistic_exam\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAIBJwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:51:14.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "holistic_exam\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:49:49.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "HEMS.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\HEMS.csproj",
+              "RelativeDocumentMoniker": "holistic_exam\\HEMS.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\HEMS.csproj",
+              "RelativeToolTip": "holistic_exam\\HEMS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-28T15:49:00.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ExamResult.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\ExamResult.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\ExamResult.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\ExamResult.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\ExamResult.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA7wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T08:00:18.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ExamAttempt.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\ExamAttempt.cs",
+              "RelativeDocumentMoniker": "holistic_exam\\Models\\ExamAttempt.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\holistic_exam (2)\\holistic_exam\\holistic_exam\\Models\\ExamAttempt.cs",
+              "RelativeToolTip": "holistic_exam\\Models\\ExamAttempt.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:59:35.128Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

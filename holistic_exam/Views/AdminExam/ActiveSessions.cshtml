@@ -1,0 +1,51 @@
+﻿@model List<AdminExamSessionViewModel>
+
+<h3 class="mb-4">🟢 Active Exam Sessions</h3>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        No active exam sessions.
+    </div>
+}
+else
+{
+    <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Student</th>
+                <th>Exam</th>
+                <th>IP</th>
+                <th>Device</th>
+                <th>Started</th>
+                <th>Last Activity</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.StudentName</td>
+                    <td>@s.ExamTitle</td>
+                    <td>@s.IpAddress</td>
+                    <td class="small">@s.UserAgent</td>
+                    <td>@s.StartedAt.ToLocalTime()</td>
+                    <td>@s.LastActivityAt.ToLocalTime()</td>
+                    <td>
+                        <span class="badge bg-success">Active</span>
+                    </td>
+                    <td>
+                        <form asp-action="TerminateSession" method="post">
+                            <input type="hidden" name="sessionId" value="@s.ExamSessionId" />
+                            <button class="btn btn-sm btn-danger">
+                                Terminate
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
